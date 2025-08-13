@@ -6,6 +6,7 @@ const router = express.Router();
 router.get("/", getAllUsers);        
 
 
-router.get('/users/:id', getUserById);
+// router.get('/users/:id', getUserById);
+router.get("/:id", getUserById);
 
 export default router;
